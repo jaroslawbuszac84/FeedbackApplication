@@ -1,3 +1,6 @@
 # FeedbackApplication
-HTML, CSS, JavaScript, React &amp; DOM Manipulation project. FrontEnd ( mock BackEnd will be added soon ) 
-Jaroslaw Buszac
+HTML, CSS, JavaScript, React and DOM Manipulation project. FrontEnd ( mock BackEnd will be added soon ) 
+P.S.
+{ It is me experimenting with the code. I hope you like it.
+jaroslawbuszac84
+}
